@@ -14,7 +14,14 @@ Three things slow these write-ups down:
 
 scribeline looks after those three things and leaves the writing to you and Claude.
 
-![Account detection and publishing flow](images/scribeline-flow.png)
+<details>
+<summary>📷 Screenshots (1)</summary>
+
+| How scribeline picks the account, then publishes |
+|---|
+| <img src="images/scribeline-flow.png" alt="Account detection and publishing flow" width="700"> |
+
+</details>
 
 - **It finds the account from the repo.** The git remote names the host, and an SSH alias such as `github.com-alice` points to the login. A small script resolves this and prints the result without ever showing a token.
 - **It loads the team's style from a profile.** A profile is one Markdown file with tone, spelling, severity labels, page names and hard rules. Teams keep their own profile private.

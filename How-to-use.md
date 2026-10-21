@@ -28,7 +28,14 @@ Run the resolver by hand any time:
 python3 scripts/resolve.py --path . --check
 ```
 
-![Resolver output for a sample repo](images/scribeline-resolver-output.png)
+<details>
+<summary>📷 Screenshots (1)</summary>
+
+| Resolver output for a sample repo |
+|---|
+| <img src="images/scribeline-resolver-output.png" alt="Resolver output for a sample repo" width="600"> |
+
+</details>
 
 `status` is one of:
 
@@ -68,7 +75,14 @@ Copy `references/profile-template.md` to `~/.config/scribeline/profiles/<name>.m
 
 A run report opens with a bottom line, then a table of every finding, then one section per finding with what we saw, why it matters and a suggested direction.
 
-![Sample findings table](images/scribeline-sample-findings.png)
+<details>
+<summary>📷 Screenshots (1)</summary>
+
+| Sample findings table |
+|---|
+| <img src="images/scribeline-sample-findings.png" alt="Sample findings table" width="600"> |
+
+</details>
 
 ## Troubleshooting
 
